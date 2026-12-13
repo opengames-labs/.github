@@ -1,0 +1,5 @@
+# Multiplayer games you host yourself
+
+OpenGames is an open-source platform for multiplayer browser games. Anyone can run their own instance, install the games they like and play together on their own server.
+
+[![Documentation](https://img.shields.io/badge/Documentation-Read%20the%20docs-222222?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjcgNyAxODYgMTg2Ij48cmVjdCB4PSI0NCIgeT0iMTUiIHdpZHRoPSIxMTIiIGhlaWdodD0iMTcwIiByeD0iMTAiIGZpbGw9IiMyMjIiIHRyYW5zZm9ybT0icm90YXRlKC0xMyAxMDAgMTAwKSIvPjxwYXRoIGQ9Ik04OCw0NiA4Myw4MSA4MSw4MyA1MSw4MCA3MiwxMDUgNjMsMTQ1IDkwLDEyNSAxMTEsMTU0IDExOCwxMTggMTUxLDExNSAxMjcsOTMgMTM0LDU1IDEwNyw3NloiIGZpbGw9IiNmMWViZGQiLz48Y2lyY2xlIGN4PSIxMDAiIGN5PSIxMDAiIHI9IjE0IiBmaWxsPSIjMjIyIi8+PGcgZmlsbD0iI2M1MmQzYyI+PGNpcmNsZSBjeD0iNDUiIGN5PSI0MSIgcj0iNSIvPjxjaXJjbGUgY3g9IjE1NCIgY3k9IjE1OSIgcj0iNSIvPjwvZz48L3N2Zz4K)](https://docs.open-games.app/)
