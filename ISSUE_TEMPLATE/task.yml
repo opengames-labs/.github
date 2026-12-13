@@ -1,0 +1,49 @@
+name: Task
+description: A planned piece of work, such as a refactor, chore, maintenance or a slice of a larger feature.
+type: Task
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What should be done, and why?
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: What is in and out of scope for this task.
+      placeholder: |
+        In scope:
+        - ...
+
+        Out of scope:
+        - ...
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: How we know the task is done.
+      value: |
+        - [ ]
+    validations:
+      required: true
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies and related issues
+      description: Blocking issues, parent features or related work in other repositories.
+      placeholder: |
+        - Blocked by #
+        - Part of #
+        - Related: opengames-labs/sdk#
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Implementation notes
+      description: Technical hints, affected modules or open questions.

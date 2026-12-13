@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Documentation
+    url: https://docs.open-games.app/
+    about: Guides and reference for running OpenGames and building games for it.
